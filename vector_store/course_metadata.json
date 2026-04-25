@@ -1,0 +1,3944 @@
+[
+  {
+    "course_id": "2301101",
+    "course_name_en": "CALCULUS I",
+    "course_name_th": "แคลคูลัส 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301102",
+    "course_name_en": "CALCULUS II",
+    "course_name_th": "แคลคูลัส 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301101"
+    }
+  },
+  {
+    "course_id": "2301103",
+    "course_name_en": "CALCULUS I",
+    "course_name_th": "แคลคูลัส 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301105",
+    "course_name_en": "CALCULUS I",
+    "course_name_th": "แคลคูลัส 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301106",
+    "course_name_en": "CALCULUS II",
+    "course_name_th": "แคลคูลัส 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301105"
+    }
+  },
+  {
+    "course_id": "2301107",
+    "course_name_en": "CALCULUS I",
+    "course_name_th": "แคลคูลัส 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301108",
+    "course_name_en": "CALCULUS II",
+    "course_name_th": "แคลคูลัส 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301107"
+    }
+  },
+  {
+    "course_id": "2301111",
+    "course_name_en": "CALCULUS",
+    "course_name_th": "แคลคูลัส",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301113",
+    "course_name_en": "CALCULUS I",
+    "course_name_th": "แคลคูลัส 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301114",
+    "course_name_en": "CALCULUS II",
+    "course_name_th": "แคลคูลัส 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301113"
+    }
+  },
+  {
+    "course_id": "2301115",
+    "course_name_en": "CALCULUS BUS I",
+    "course_name_th": "แคลคูลัสสำหรับธุรกิจ 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301116",
+    "course_name_en": "CALCULUS BUS II",
+    "course_name_th": "แคลคูลัสสำหรับธุรกิจ 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301115"
+    }
+  },
+  {
+    "course_id": "2301117",
+    "course_name_en": "CALCULUS I",
+    "course_name_th": "แคลคูลัส 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301118",
+    "course_name_en": "CALCULUS II",
+    "course_name_th": "แคลคูลัส 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301117"
+    }
+  },
+  {
+    "course_id": "2301119",
+    "course_name_en": "CAL BUS",
+    "course_name_th": "แคลคูลัสสำหรับธุรกิจ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301145",
+    "course_name_en": "ANAL GEOMETRY",
+    "course_name_th": "เรขาคณิตวิเคราะห์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301170",
+    "course_name_en": "COMP PROG",
+    "course_name_th": "คอมพิวเตอร์และการโปรแกรม",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301172",
+    "course_name_en": "COMP PROG LAB",
+    "course_name_th": "ปฏิบัติการคอมพิวเตอร์และการโปรแกรม",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301170"
+    }
+  },
+  {
+    "course_id": "2301173",
+    "course_name_en": "PROGRAMMING",
+    "course_name_th": "การเขียนโปรแกรม",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301180",
+    "course_name_en": "EXPLORE CS",
+    "course_name_th": "เปิดโลกวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301170"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301173"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301181",
+    "course_name_en": "FIN MATH MODEL",
+    "course_name_th": "ตัวแบบคณิตศาสตร์ทางการเงิน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301203",
+    "course_name_en": "CALCULUS III",
+    "course_name_th": "แคลคูลัส 3",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301102"
+    }
+  },
+  {
+    "course_id": "2301204",
+    "course_name_en": "CALCULUS IV",
+    "course_name_th": "แคลคูลัส 4",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301203"
+    }
+  },
+  {
+    "course_id": "2301207",
+    "course_name_en": "CALCULUS III",
+    "course_name_th": "แคลคูลัส 3",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301108"
+    }
+  },
+  {
+    "course_id": "2301215",
+    "course_name_en": "MULTIVAR CALCULUS",
+    "course_name_th": "แคลคูลัสหลายตัวแปร",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301102"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301108"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301118"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301216",
+    "course_name_en": "LIN ALG DIFF EQ",
+    "course_name_th": "พีชคณิตเชิงเส้นและสมการเชิงอนุพันธ์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301108"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301118"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301217",
+    "course_name_en": "CALCULUS III",
+    "course_name_th": "แคลคูลัส 3",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301108"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301118"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301218",
+    "course_name_en": "CALCULUS IV",
+    "course_name_th": "แคลคูลัส 4",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301108"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301118"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301220",
+    "course_name_en": "MATH MODEL REASON",
+    "course_name_th": "ตัวแบบและการให้เหตุผลเชิงคณิตศาสตร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301221",
+    "course_name_en": "PRIN MATH I",
+    "course_name_th": "หลักคณิตศาสตร์ 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301222",
+    "course_name_en": "PRIN MATH II",
+    "course_name_th": "หลักคณิตศาสตร์ 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301221"
+    }
+  },
+  {
+    "course_id": "2301223",
+    "course_name_en": "MATH MODEL REASON",
+    "course_name_th": "ตัวแบบและการให้เหตุผลเชิงคณิตศาสตร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301224",
+    "course_name_en": "PRIN MATH",
+    "course_name_th": "หลักคณิตศาสตร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301223"
+    }
+  },
+  {
+    "course_id": "2301227",
+    "course_name_en": "PRIN MATH I",
+    "course_name_th": "หลักคณิตศาสตร์ 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301220"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301228",
+    "course_name_en": "PRIN MATH II",
+    "course_name_th": "หลักคณิตศาสตร์ 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301227"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301230",
+    "course_name_en": "DISCRETE CS",
+    "course_name_th": "คณิตศาสตร์ดิสครีตสำหรับวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301220"
+    }
+  },
+  {
+    "course_id": "2301231",
+    "course_name_en": "INTRO THEORY EQN",
+    "course_name_th": "ทฤษฎีสมการเบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301232",
+    "course_name_en": "DISCRETE MATH/APP",
+    "course_name_th": "คณิตศาสตร์ดิสครีตและการประยุกต์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301233",
+    "course_name_en": "DISCRETE MATH",
+    "course_name_th": "คณิตศาสตร์ดิสครีต",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301220"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301223"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301234",
+    "course_name_en": "LINEAR ALGEBRA I",
+    "course_name_th": "พีชคณิตเชิงเส้น 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301220"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301223"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301242",
+    "course_name_en": "GEOMETRY",
+    "course_name_th": "เรขาคณิต",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301223"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301225"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301247",
+    "course_name_en": "PROB/STAT",
+    "course_name_th": "ความน่าจะเป็นและสถิติ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301102"
+    }
+  },
+  {
+    "course_id": "2301250",
+    "course_name_en": "COMPUTER ETHICS",
+    "course_name_th": "จรรยาบรรณคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301251",
+    "course_name_en": "REQ ENG PROC",
+    "course_name_th": "กระบวนการวิศวกรรมความต้องการ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301260"
+    }
+  },
+  {
+    "course_id": "2301260",
+    "course_name_en": "PROG TECH",
+    "course_name_th": "เทคนิคการทำโปรแกรม",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "AND",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301170"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301172"
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301173"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301261",
+    "course_name_en": "INTRO INFO SYSTEM",
+    "course_name_th": "ความรู้เบื้องต้นเกี่ยวกับระบบข้อสนเทศ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301170"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301172"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301263",
+    "course_name_en": "D STRUC FUND ALGOR",
+    "course_name_th": "โครงสร้างข้อมูลและขั้นตอนวิธีหลักมูล",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301260"
+    }
+  },
+  {
+    "course_id": "2301265",
+    "course_name_en": "DATA STRUC ALGOR",
+    "course_name_th": "โครงสร้างข้อมูล การออกแบบและวิเคราะห์ขั้นตอนวิธี",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301260"
+    }
+  },
+  {
+    "course_id": "2301266",
+    "course_name_en": "ELEM DATA LITERACY",
+    "course_name_th": "ความฉลาดรู้เชิงข้อมูลเบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301172"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301173"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301268",
+    "course_name_en": "COMPUTATIONAL MATH",
+    "course_name_th": "คณิตศาสตร์การคณนา",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "AND",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301118"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301172"
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301269",
+    "course_name_en": "COMP MATH II",
+    "course_name_th": "คณิตศาสตร์การคณนา 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301268"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301274",
+    "course_name_en": "COMP SYS",
+    "course_name_th": "ระบบคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301260"
+    }
+  },
+  {
+    "course_id": "2301275",
+    "course_name_en": "COMP NETWORKING",
+    "course_name_th": "เครือข่ายคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301170"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301173"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301279",
+    "course_name_en": "INTRO COMP NETWORK",
+    "course_name_th": "ระบบเครือข่ายคอมพิวเตอร์เบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301286",
+    "course_name_en": "PROB/STAT",
+    "course_name_th": "ความน่าจะเป็นและสถิติ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301105"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301107"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301113"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301117"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301288",
+    "course_name_en": "MATH FOUND ACT SCI",
+    "course_name_th": "รากฐานทางคณิตศาสตร์สำหรับศาสตร์การประกัน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301286"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301247"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301290",
+    "course_name_en": "COMP SCI MINI PROJ",
+    "course_name_th": "โครงงานขนาดเล็กทางวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "C.F."
+    }
+  },
+  {
+    "course_id": "2301302",
+    "course_name_en": "MATH ANALYSIS",
+    "course_name_th": "คณิตวิเคราะห์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301102"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301106"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301108"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301116"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301118"
+            }
+          ]
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301221"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301227"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301307",
+    "course_name_en": "INTRO REAL ANAL I",
+    "course_name_th": "การวิเคราะห์เชิงจริงเบื้องต้น 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "AND",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301118"
+            },
+            {
+              "logic": "OR",
+              "conditions": [
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301224"
+                },
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301228"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301308",
+    "course_name_en": "FN COMPLEX VAR",
+    "course_name_th": "ฟังก์ชันของตัวแปรเชิงซ้อน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301203"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301207"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301215"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301217"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301309",
+    "course_name_en": "INTRO REAL ANAL II",
+    "course_name_th": "การวิเคราะห์เชิงจริงเบื้องต้น 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301302"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301307"
+        },
+        {
+          "logic": "COREQ",
+          "conditions": [
+            {
+              "logic": "OR",
+              "conditions": [
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301234"
+                },
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301333"
+                },
+                {
+                  "logic": "SINGLE",
+                  "course_id": "C.F."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301312",
+    "course_name_en": "DIFF EQUATIONS",
+    "course_name_th": "สมการเชิงอนุพันธ์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301102"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301106"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301108"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301114"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301118"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301314",
+    "course_name_en": "INTRO PT DIFF EQ",
+    "course_name_th": "สมการเชิงอนุพันธ์ย่อยเบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301312"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301315",
+    "course_name_en": "INTRO MATH MODEL",
+    "course_name_th": "การสร้างตัวแบบเชิงคณิตศาสตร์เบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301102"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301106"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301108"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301114"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301118"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301317",
+    "course_name_en": "METH APP MATH",
+    "course_name_th": "วิธีทางคณิตศาสตร์ประยุกต์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301216"
+    }
+  },
+  {
+    "course_id": "2301321",
+    "course_name_en": "COMBINA GRAPH THEO",
+    "course_name_th": "คณิตศาสตร์เชิงการจัดและทฤษฎีกราฟ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301220"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301223"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301323",
+    "course_name_en": "NUMBER SYSTEMS",
+    "course_name_th": "ระบบจำนวน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301224"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301227"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301331",
+    "course_name_en": "THEORY OF NUMBERS",
+    "course_name_th": "ทฤษฎีจำนวน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301222"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301224"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301228"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301333",
+    "course_name_en": "LINEAR ALGEBRA",
+    "course_name_th": "พีชคณิตเชิงเส้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301102"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301108"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301118"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301335",
+    "course_name_en": "LINEAR ALGEBRA",
+    "course_name_th": "พีชคณิตเชิงเส้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301225"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301336",
+    "course_name_en": "LINEAR ALGEBRA II",
+    "course_name_th": "พีชคณิตเชิงเส้น 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "AND",
+          "conditions": [
+            {
+              "logic": "OR",
+              "conditions": [
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301221"
+                },
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301224"
+                },
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301227"
+                }
+              ]
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301234"
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301337",
+    "course_name_en": "ABST ALGEBRA I",
+    "course_name_th": "พีชคณิตนามธรรม 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301224"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301227"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301338",
+    "course_name_en": "ABST ALGEBRA II",
+    "course_name_th": "พีชคณิตนามธรรม 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301337"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301345"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301340",
+    "course_name_en": "MODERN GEOMETRY",
+    "course_name_th": "เรขาคณิตแผนใหม่",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301203"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301207"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301217"
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301234"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301333"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "C.F."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301345",
+    "course_name_en": "ABSTRACT ALGEBRA",
+    "course_name_th": "พีชคณิตนามธรรม",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301222"
+    }
+  },
+  {
+    "course_id": "2301350",
+    "course_name_en": "USR INTERFACE DSGN",
+    "course_name_th": "การออกแบบส่วนประสานกับผู้ใช้",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301170"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301173"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301351",
+    "course_name_en": "MOD CRYPTO",
+    "course_name_th": "",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301220"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301223"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301357",
+    "course_name_en": "ARCH CLOUD",
+    "course_name_th": "สถาปัตยกรรมบนคลาวด์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301371"
+    }
+  },
+  {
+    "course_id": "2301360",
+    "course_name_en": "INFO SYS MGT",
+    "course_name_th": "การจัดการระบบสารสนเทศ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301170"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301173"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301361",
+    "course_name_en": "SYS ANAL/DSGN",
+    "course_name_th": "การวิเคราะห์และออกแบบระบบ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301363",
+    "course_name_en": "OPERATIONS RES I",
+    "course_name_th": "การวิจัยดำเนินการ 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301247"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301286"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301364",
+    "course_name_en": "OPERATIONS RES II",
+    "course_name_th": "การวิจัยดำเนินการ 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301234"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301333"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301365",
+    "course_name_en": "ALGOR DSGN ANAL",
+    "course_name_th": "การออกแบบและวิเคราะห์ขั้นตอนวิธี",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301263"
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301232"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301233"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2110200"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301366",
+    "course_name_en": "NUMERICAL ANALYSIS",
+    "course_name_th": "การวิเคราะห์เชิงตัวเลข",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301102"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301106"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301108"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301114"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301118"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301367",
+    "course_name_en": "S/W ENG METHOD DEV",
+    "course_name_th": "วิธีการและการพัฒนาทางวิศวกรรมซอฟต์แวร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301375"
+    }
+  },
+  {
+    "course_id": "2301368",
+    "course_name_en": "IMAGE PROCESSING",
+    "course_name_th": "การประมวลภาพ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301234"
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301263"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301265"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301369",
+    "course_name_en": "DATA COMM I",
+    "course_name_th": "การสื่อสารข้อมูล 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301260"
+    }
+  },
+  {
+    "course_id": "2301371",
+    "course_name_en": "OPER SYS",
+    "course_name_th": "ระบบปฏิบัติการ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301263"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301265"
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301274"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301375",
+    "course_name_en": "DBASE SYS",
+    "course_name_th": "ระบบฐานข้อมูล",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301263"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301265"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301377",
+    "course_name_en": "COMP GRPHCS",
+    "course_name_th": "คอมพิวเตอร์กราฟิกส์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301234"
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301263"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301265"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301379",
+    "course_name_en": "THEO COMPUTATION",
+    "course_name_th": "ทฤษฎีคอมพิวเทชัน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301230"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301232"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301233"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301380",
+    "course_name_en": "PL PRIN/PROC",
+    "course_name_th": "หลักการและการประมวลภาษาโปรแกรม",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301274"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301379"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301381",
+    "course_name_en": "PROBABILITY THEORY",
+    "course_name_th": "ทฤษฎีความน่าจะเป็น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301102"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301108"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301118"
+            }
+          ]
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301247"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301286"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301382",
+    "course_name_en": "STAT METHODS",
+    "course_name_th": "ระเบียบวิธีทางสถิติ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301286"
+    }
+  },
+  {
+    "course_id": "2301383",
+    "course_name_en": "INTRO STOC PROCESS",
+    "course_name_th": "กระบวนการสโตแคสติกเบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301381"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301384",
+    "course_name_en": "MATH STAT",
+    "course_name_th": "คณิตสถิติศาสตร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301381"
+    }
+  },
+  {
+    "course_id": "2301385",
+    "course_name_en": "STAT LAB",
+    "course_name_th": "ปฏิบัติการสถิติ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301286"
+    }
+  },
+  {
+    "course_id": "2301386",
+    "course_name_en": "MATH FOUND INVEST",
+    "course_name_th": "รากฐานทางคณิตศาสตร์สำหรับการลงทุน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301247"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301286"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301387",
+    "course_name_en": "MATH FOUND DERIV",
+    "course_name_th": "รากฐานทางคณิตศาสตร์สำหรับตราสารอนุพันธ์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301286"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301247"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301397",
+    "course_name_en": "PRE CS INTERN",
+    "course_name_th": "การเตรียมความพร้อมสำหรับการฝึกงานทางวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301398",
+    "course_name_en": "COMP SCI INTERN",
+    "course_name_th": "การฝึกงานทางวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301397"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2300398"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301399",
+    "course_name_en": "PROJECT PROPOSAL",
+    "course_name_th": "การเสนอโครงงาน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301404",
+    "course_name_en": "INTRO LEBESGUE INT",
+    "course_name_th": "การอินทิเกรตเชิงเลอเบส์กเบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301307"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301302"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301405",
+    "course_name_en": "INTRO FUNCT ANAL",
+    "course_name_th": "การวิเคราะห์เชิงฟังก์ชันเบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "AND",
+          "conditions": [
+            {
+              "logic": "OR",
+              "conditions": [
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301234"
+                },
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301333"
+                }
+              ]
+            },
+            {
+              "logic": "OR",
+              "conditions": [
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301302"
+                },
+                {
+                  "logic": "SINGLE",
+                  "course_id": "2301307"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301421",
+    "course_name_en": "MATH LOGIC",
+    "course_name_th": "คณิตตรรกศาสตร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301224"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301225"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301422",
+    "course_name_en": "SET THEORY",
+    "course_name_th": "ทฤษฎีเซต",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301224"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301225"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301442",
+    "course_name_en": "DIFF GEOMETRY",
+    "course_name_th": "เรขาคณิตเชิงอนุพันธ์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301204"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301217"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301444",
+    "course_name_en": "ELEMENTARY TOP",
+    "course_name_th": "ทอพอโลยีเบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301302"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301307"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301445",
+    "course_name_en": "QUANTUM COMP",
+    "course_name_th": "การคำนวณเชิงควอนตัม",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301263"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301265"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301451",
+    "course_name_en": "SOFTWARE TESTING",
+    "course_name_th": "การทดสอบซอฟต์แวร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301367"
+    }
+  },
+  {
+    "course_id": "2301452",
+    "course_name_en": "SOFTWARE DESIGN",
+    "course_name_th": "การออกแบบซอฟต์แวร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301367"
+    }
+  },
+  {
+    "course_id": "2301455",
+    "course_name_en": "SEQ ANAL ALGOR BIO",
+    "course_name_th": "ขั้นตอนวิธีการวิเคราะห์ลำดับข้อมูลในชีวสารสนเทศศาสตร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301456",
+    "course_name_en": "INTRO DW/DM",
+    "course_name_th": "คลังข้อมูลและการทำเหมืองข้อมูลเบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301375"
+    }
+  },
+  {
+    "course_id": "2301457",
+    "course_name_en": "MATH PERSP ML ALGO",
+    "course_name_th": "มุมมองทางคณิตศาสตร์สำหรับขั้นตอนวิธีการเรียนรู้ของเครื่อง",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301286"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301234"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301458",
+    "course_name_en": "APP DEEP LRNG",
+    "course_name_th": "การเรียนรู้เชิงลึกแบบประยุกต์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301234"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301333"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301462",
+    "course_name_en": "DIST OPER SYS",
+    "course_name_th": "ระบบปฏิบัติการแบบกระจาย",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301371"
+    }
+  },
+  {
+    "course_id": "2301463",
+    "course_name_en": "DIST DBASE SYS",
+    "course_name_th": "ระบบฐานข้อมูลแบบกระจาย",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301375"
+    }
+  },
+  {
+    "course_id": "2301466",
+    "course_name_en": "INTRO MOBILE COMP",
+    "course_name_th": "การคำนวณสำหรับอุปกรณ์เคลื่อนที่เบื้องต้น",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301279"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301369"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301468",
+    "course_name_en": "COMPUTER VISION",
+    "course_name_th": "คอมพิวเตอร์วิทัศน์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301234"
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301265"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301365"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301475",
+    "course_name_en": "LOGIC FUNC PROG",
+    "course_name_th": "การทำโปรแกรมเชิงตรรกะและการทำโปรแกรมเชิงฟังก์ชัน",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301230"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301233"
+            }
+          ]
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301263"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301265"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301476",
+    "course_name_en": "AI EXPERT SYS",
+    "course_name_th": "ปัญญาประดิษฐ์และระบบผู้เชี่ยวชาญ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "AND",
+      "conditions": [
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301230"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301233"
+            }
+          ]
+        },
+        {
+          "logic": "OR",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301263"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301265"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301478",
+    "course_name_en": "SOFTWARE PROJ MGT",
+    "course_name_th": "การจัดการโครงการซอฟต์แวร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301367"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2110423"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301479",
+    "course_name_en": "OBJ-ORI ANAL/DSGN",
+    "course_name_th": "การวิเคราะห์และออกแบบเชิงวัตถุ",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301361"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301367"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301480",
+    "course_name_en": "SEMINAR COMP SCI",
+    "course_name_th": "สัมมนาทางวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301481",
+    "course_name_en": "THEORY OF GAMES",
+    "course_name_th": "ทฤษฎีเกมส์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301286"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301247"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301482",
+    "course_name_en": "QUEUEING THEORY",
+    "course_name_th": "ทฤษฎีคิว",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301286"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301247"
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301483",
+    "course_name_en": "MATH MTD RISK TH",
+    "course_name_th": "วิธีทางคณิตศาสตร์ในทฤษฎีความเสี่ยง",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301381"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301486",
+    "course_name_en": "CO-OP ED",
+    "course_name_th": "สหกิจศึกษา",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2300398"
+    }
+  },
+  {
+    "course_id": "2301487",
+    "course_name_en": "COMP SCI PROJECT",
+    "course_name_th": "โครงการวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2301399"
+    }
+  },
+  {
+    "course_id": "2301488",
+    "course_name_en": "WRKSP COMP SCI",
+    "course_name_th": "ฝึกปฏิบัติการทางวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301489",
+    "course_name_en": "WRKSP MATH CONCPT",
+    "course_name_th": "ฝึกปฏิบัติการเกี่ยวกับแนวคิดทางคณิตศาสตร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301490",
+    "course_name_en": "SEMINAR",
+    "course_name_th": "สัมมนา",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301491",
+    "course_name_en": "SPEC TOP COMP SCI",
+    "course_name_th": "หัวข้อพิเศษทางวิทยาการคอมพิวเตอร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301492",
+    "course_name_en": "SPEC TOP MATH I",
+    "course_name_th": "หัวข้อพิเศษทางคณิตศาสตร์ 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "C.F."
+    }
+  },
+  {
+    "course_id": "2301493",
+    "course_name_en": "SPEC TOP MATH II",
+    "course_name_th": "หัวข้อพิเศษทางคณิตศาสตร์ 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "C.F."
+    }
+  },
+  {
+    "course_id": "2301494",
+    "course_name_en": "SP TOP COMP SCI II",
+    "course_name_th": "หัวข้อพิเศษทางวิทยาการคอมพิวเตอร์ 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301495",
+    "course_name_en": "SEL TOP COM SCI I",
+    "course_name_th": "เรื่องคัดเฉพาะทางวิทยาการคอมพิวเตอร์ 1",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301496",
+    "course_name_en": "SEL TOP COM SCI II",
+    "course_name_th": "เรื่องคัดเฉพาะทางวิทยาการคอมพิวเตอร์ 2",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301497",
+    "course_name_en": "CO-OP ED",
+    "course_name_th": "สหกิจศึกษา",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ปริญญาตรี"
+    }
+  },
+  {
+    "course_id": "2301498",
+    "course_name_en": "CO-OP ED",
+    "course_name_th": "สหกิจศึกษา",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "2300398"
+    }
+  },
+  {
+    "course_id": "2301499",
+    "course_name_en": "SENIOR PROJECT",
+    "course_name_th": "โครงงานวิทยาศาสตร์",
+    "degree_level": "ปริญญาตรี",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "SENIOR"
+    }
+  },
+  {
+    "course_id": "2301501",
+    "course_name_en": "MATH LOGIC",
+    "course_name_th": "คณิตตรรกศาสตร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301224"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301227"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301502",
+    "course_name_en": "AXIOM SET THEORY",
+    "course_name_th": "ทฤษฎีเซตเชิงสัจพจน์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301221"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301224"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301227"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301510",
+    "course_name_en": "FUND ABSTR MATH",
+    "course_name_th": "หลักมูลของคณิตศาสตร์นามธรรม",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301520",
+    "course_name_en": "FUND AMCS",
+    "course_name_th": "หลักมูลของคณิตศาสตร์ประยุกต์และวิทยาการคณนา",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301532",
+    "course_name_en": "CODING THEORY",
+    "course_name_th": "",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301551",
+    "course_name_en": "PROG PRIN",
+    "course_name_th": "หลักการสร้างโปรแกรม",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301552",
+    "course_name_en": "PRIN DSTRUC ALGOR",
+    "course_name_th": "หลักโครงสร้างข้อมูลและขั้นตอนวิธี",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301553",
+    "course_name_en": "PRIN PROG DSTRUCT",
+    "course_name_th": "หลักการเขียนโปรแกรมและโครงสร้างข้อมูล",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301560",
+    "course_name_en": "COMP TOOLS MATH",
+    "course_name_th": "เครื่องมือทางคอมพิวเตอร์ในงานคณิตศาสตร์",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301591",
+    "course_name_en": "INDIV STU I",
+    "course_name_th": "เอกัตศึกษา 1",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301592",
+    "course_name_en": "INDIV STU II",
+    "course_name_th": "เอกัตศึกษา 2",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301598",
+    "course_name_en": "UNDERGD RES PRJ I",
+    "course_name_th": "โครงงานวิจัยระดับปริญญาบัณฑิต 1",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301599",
+    "course_name_en": "UNDERGD RES PRJ II",
+    "course_name_th": "โครงงานวิจัยระดับปริญญาบัณฑิต 2",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301601",
+    "course_name_en": "RECURSION THEORY",
+    "course_name_th": "ทฤษฎีการเวียนเกิด",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301501"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301602",
+    "course_name_en": "MODEL THEORY",
+    "course_name_th": "ทฤษฎีตัวแบบ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "AND",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301501"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301502"
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301603",
+    "course_name_en": "SET THEORY",
+    "course_name_th": "ทฤษฎีเซต",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "AND",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301501"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301502"
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301608",
+    "course_name_en": "MATH FOUND CRYPTO",
+    "course_name_th": "",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301609",
+    "course_name_en": "ANAL NUM THEO I",
+    "course_name_th": "ทฤษฎีจำนวนเชิงวิเคราะห์ 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301610",
+    "course_name_en": "LIN/MULTILIN ALG",
+    "course_name_th": "พีชคณิตเชิงเส้นและเชิงหลายเส้น",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301611",
+    "course_name_en": "APP LIN ALG",
+    "course_name_th": "พีชคณิตเชิงเส้นประยุกต์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301612",
+    "course_name_en": "REPR THEO I",
+    "course_name_th": "ทฤษฎีตัวแทน 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301610"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301613",
+    "course_name_en": "ABST ALGEBRA I",
+    "course_name_th": "พีชคณิตนามธรรม 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301614",
+    "course_name_en": "ABST ALGEBRA II",
+    "course_name_th": "พีชคณิตนามธรรม 2",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301613"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301616",
+    "course_name_en": "ALG SEMIGROUP TH",
+    "course_name_th": "ทฤษฎีเซมิกรุปเชิงพีชคณิต",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301617",
+    "course_name_en": "LIE ALGEBRAS I",
+    "course_name_th": "พีชคณิตลี 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301610"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301618",
+    "course_name_en": "COMBINATORIAL TH",
+    "course_name_th": "ทฤษฎีเชิงวิธีจัดหมู่",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301619",
+    "course_name_en": "ALG NUMBER THEO I",
+    "course_name_th": "ทฤษฎีจำนวนเชิงพีชคณิต 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301613"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301620",
+    "course_name_en": "MATH ANALYSIS",
+    "course_name_th": "คณิตวิเคราะห์",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301621",
+    "course_name_en": "REAL ANALYSIS I",
+    "course_name_th": "การวิเคราะห์เชิงจริง 1",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301622",
+    "course_name_en": "REAL ANALYSIS II",
+    "course_name_th": "การวิเคราะห์เชิงจริง 2",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301621"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301623",
+    "course_name_en": "COMPLEX ANALYSIS",
+    "course_name_th": "การวิเคราะห์เชิงซ้อน",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต, ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301624",
+    "course_name_en": "APPLIED ANALYSIS",
+    "course_name_th": "การวิเคราะห์เชิงประยุกต์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301625",
+    "course_name_en": "STOCHASTIC PROC",
+    "course_name_th": "กระบวนการสโตแคสติก",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301629",
+    "course_name_en": "FUNCTIONL ANALYSIS",
+    "course_name_th": "การวิเคราะห์เชิงฟังก์ชัน",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301622"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301631",
+    "course_name_en": "TOPOLOGY",
+    "course_name_th": "ทอพอโลยี",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต, ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301632",
+    "course_name_en": "ALGEBRAIC TOPOLOGY",
+    "course_name_th": "ทอพอโลยีเชิงพีชคณิต",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต, ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301631"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301634",
+    "course_name_en": "CX DISC GEOM",
+    "course_name_th": "เรขาคณิตนูนและเรขาคณิตวิยุต",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301635",
+    "course_name_en": "DIFF MANIFOLDS",
+    "course_name_th": "แมนิโฟลด์หาอนุพันธ์ได้",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต, ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301631"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301640",
+    "course_name_en": "FUND MATH PROG",
+    "course_name_th": "หลักมูลของกำหนดการเชิงคณิตศาสตร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301641",
+    "course_name_en": "METH OF APP MATH I",
+    "course_name_th": "ระเบียบวิธีของคณิตศาสตร์ประยุกต์ 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301642",
+    "course_name_en": "INTEGER PROG",
+    "course_name_th": "กำหนดการเชิงจำนวนเต็ม",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301645",
+    "course_name_en": "LINEAR PROG THEO",
+    "course_name_th": "ทฤษฎีกำหนดการเชิงเส้น",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301646",
+    "course_name_en": "NONLIN PROG THEO",
+    "course_name_th": "ทฤษฎีกำหนดการไม่เชิงเส้น",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301647",
+    "course_name_en": "ELEM MACH LEARN",
+    "course_name_th": "ส่วนประกอบของการเรียนรู้ของเครื่อง",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301648",
+    "course_name_en": "ARCH DEEP LEARN",
+    "course_name_th": "สถาปัตยกรรมของการเรียนรู้เชิงลึก",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301649",
+    "course_name_en": "COMB DSGN THEO",
+    "course_name_th": "ทฤษฎีแผนแบบเชิงการจัด",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301650",
+    "course_name_en": "PART DIFF EQ I",
+    "course_name_th": "สมการเชิงอนุพันธ์ย่อย 1",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301651",
+    "course_name_en": "IT MGT",
+    "course_name_th": "การบริหารจัดการเทคโนโลยีสารสนเทศ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301652",
+    "course_name_en": "NUM ANAL APP",
+    "course_name_th": "การวิเคราะห์เชิงตัวเลขและการประยุกต์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301653",
+    "course_name_en": "NUM ANALYSIS I",
+    "course_name_th": "การวิเคราะห์เชิงตัวเลข 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301656",
+    "course_name_en": "DATA MINING/APP",
+    "course_name_th": "เหมืองข้อมูลและการประยุกต์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301657",
+    "course_name_en": "ENTR RES PLAN",
+    "course_name_th": "การวางแผนทรัพยากรขององค์กร",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301658",
+    "course_name_en": "BUS PROC MGT",
+    "course_name_th": "การบริหารกระบวนการธุรกิจ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301661",
+    "course_name_en": "PROBABILITY THEORY",
+    "course_name_th": "ทฤษฎีความน่าจะเป็น",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301621"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301663",
+    "course_name_en": "OBJ-ORI DSGN",
+    "course_name_th": "การออกแบบเชิงวัตถุ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301665",
+    "course_name_en": "MATH STAT",
+    "course_name_th": "คณิตสถิติศาสตร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301620"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301621"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "2301624"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301667",
+    "course_name_en": "USABILITY WEB DSGN",
+    "course_name_th": "ความสามารถในการใช้งานและการออกแบบเว็บ",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301670",
+    "course_name_en": "GRAPH THEORY/APP",
+    "course_name_th": "ทฤษฎีกราฟและการประยุกต์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "บัณฑิตศึกษา"
+    }
+  },
+  {
+    "course_id": "2301673",
+    "course_name_en": "THEO TIME SERIES",
+    "course_name_th": "ทฤษฎีของตัวแบบอนุกรมเวลา",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301675",
+    "course_name_en": "MATH MODELING",
+    "course_name_th": "การสร้างตัวแบบเชิงคณิตศาสตร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301676",
+    "course_name_en": "STOCHASTIC MODELS",
+    "course_name_th": "ตัวแบบสโตแคสติก",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301677",
+    "course_name_en": "LIN NETWORK OPT",
+    "course_name_th": "การหาค่าเหมาะที่สุดของข่ายงานเชิงเส้น",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301679",
+    "course_name_en": "FOUND APP STAT",
+    "course_name_th": "รากฐานสำหรับสถิติเชิงประยุกต์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301680",
+    "course_name_en": "STO SIM METH",
+    "course_name_th": "วิธีการจำลองทางสโตแคสติก",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301681",
+    "course_name_en": "DSGN/ANAL ALGOR",
+    "course_name_th": "การออกแบบและวิเคราะห์ขั้นตอนวิธี",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301682",
+    "course_name_en": "INTEGER PROG",
+    "course_name_th": "กำหนดการเชิงจำนวนเต็ม",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "บัณฑิตศึกษา"
+    }
+  },
+  {
+    "course_id": "2301684",
+    "course_name_en": "NONLIN PROG ALGO",
+    "course_name_th": "ขั้นตอนวิธีกำหนดการไม่เชิงเส้น",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301686",
+    "course_name_en": "FUZZY LOGIC",
+    "course_name_th": "ตรรกศาสตร์ฟัสสิ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301688",
+    "course_name_en": "GRAPH NETWORK ANAL",
+    "course_name_th": "การวิเคราะห์กราฟและโครงข่าย",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301689",
+    "course_name_en": "ART NEURAL NETWORK",
+    "course_name_th": "ข่ายงานประสาทประดิษฐ์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301690",
+    "course_name_en": "SPEC TPCS ADV MATH",
+    "course_name_th": "เรื่องพิเศษทางคณิตศาสตร์ขั้นสูง",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301691",
+    "course_name_en": "SPEC TOP ALG",
+    "course_name_th": "เรื่องพิเศษทางพีชคณิต",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301692",
+    "course_name_en": "SPEC TPCS ANALYSIS",
+    "course_name_th": "เรื่องพิเศษทางการวิเคราะห์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301693",
+    "course_name_en": "SPEC TPCS GEOMETRY",
+    "course_name_th": "เรื่องพิเศษทางเรขาคณิต",
+    "degree_level": "บัณฑิตศึกษา - มหาบัณฑิต, ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301694",
+    "course_name_en": "SPEC TPCS APP MATH",
+    "course_name_th": "เรื่องพิเศษทางคณิตศาสตร์ประยุกต์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301695",
+    "course_name_en": "SPEC COMPNL SCI",
+    "course_name_th": "เรื่องพิเศษทางวิทยาการคณนา",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301698",
+    "course_name_en": "COMPRE EXAM MATH",
+    "course_name_th": "การสอบรวบยอดความรู้ทางคณิตศาสตร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301701",
+    "course_name_en": "SEMINAR",
+    "course_name_th": "สัมมนา",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301702",
+    "course_name_en": "SEMINAR",
+    "course_name_th": "สัมมนา",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301704",
+    "course_name_en": "RES MATH I",
+    "course_name_th": "การวิจัยทางคณิตศาสตร์ 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301705",
+    "course_name_en": "RES MATH II",
+    "course_name_th": "การวิจัยทางคณิตศาสตร์ 2",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301706",
+    "course_name_en": "RES MATH III",
+    "course_name_th": "การวิจัยทางคณิตศาสตร์ 3",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301707",
+    "course_name_en": "RES MATH IV",
+    "course_name_th": "การวิจัยทางคณิตศาสตร์ 4",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301708",
+    "course_name_en": "RES MATH V",
+    "course_name_th": "การวิจัยทางคณิตศาสตร์ 5",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301709",
+    "course_name_en": "RES MATH VI",
+    "course_name_th": "การวิจัยทางคณิตศาสตร์ 6",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301710",
+    "course_name_en": "DATABASE SYSTEMS",
+    "course_name_th": "ระบบฐานข้อมูล",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301711",
+    "course_name_en": "ALGEBRAIC GEOMETRY",
+    "course_name_th": "เรขาคณิตเชิงพีชคณิต",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301613"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301712",
+    "course_name_en": "S/W METHODOLOGY",
+    "course_name_th": "ระเบียบวิธีซอฟต์แวร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301717",
+    "course_name_en": "LIE ALGEBRAS II",
+    "course_name_th": "พีชคณิตลี 2",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "AND",
+          "conditions": [
+            {
+              "logic": "SINGLE",
+              "course_id": "2301614"
+            },
+            {
+              "logic": "SINGLE",
+              "course_id": "2301617"
+            }
+          ]
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301719",
+    "course_name_en": "ALG NUMBER THEO II",
+    "course_name_th": "ทฤษฎีจำนวนเชิงพีชคณิต 2",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "OR",
+      "conditions": [
+        {
+          "logic": "SINGLE",
+          "course_id": "2301613"
+        },
+        {
+          "logic": "SINGLE",
+          "course_id": "C.F."
+        }
+      ]
+    }
+  },
+  {
+    "course_id": "2301721",
+    "course_name_en": "ADVANCED ANAL I",
+    "course_name_th": "การวิเคราะห์ขั้นสูง 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "C.F."
+    }
+  },
+  {
+    "course_id": "2301732",
+    "course_name_en": "COMP SYS ORGANIZ",
+    "course_name_th": "การจัดระบบคอมพิวเตอร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301736",
+    "course_name_en": "DISTR COMP SYS",
+    "course_name_th": "ระบบคอมพิวเตอร์แบบกระจาย",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301740",
+    "course_name_en": "BSC INFO TECH TAX",
+    "course_name_th": "เทคโนโลยีสารสนเทศพื้นฐานเพื่อการจัดเก็บภาษี",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301741",
+    "course_name_en": "DATA SCI TAX",
+    "course_name_th": "วิทยาศาสตร์ข้อมูลสำหรับการจัดเก็บภาษี",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301750",
+    "course_name_en": "AUTOMATA THEORY",
+    "course_name_th": "ทฤษฎีออโตมาตา",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301752",
+    "course_name_en": "ADV TOPIC COMPUTIN",
+    "course_name_th": "เรื่องขั้นสูงทางการคำนวณ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301753",
+    "course_name_en": "ADV BIOIN COMP BIO",
+    "course_name_th": "เรื่องขั้นสูงทางชีวสารสนเทศและชีววิทยาเชิงคำนวณ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301754",
+    "course_name_en": "ADV TOPIC SW DEV",
+    "course_name_th": "เรื่องขั้นสูงทางการพัฒนาซอฟต์แวร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301755",
+    "course_name_en": "ADV TOPIC IT",
+    "course_name_th": "เรื่องขั้นสูงทางเทคโนโลยีสารสนเทศ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301756",
+    "course_name_en": "ADV TOPIC COM INTL",
+    "course_name_th": "เรื่องขั้นสูงทางความฉลาดเชิงคอมพิวเตอร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301762",
+    "course_name_en": "NTWK ARCH DSGN",
+    "course_name_th": "การออกแบบสถาปัตยกรรมเครือข่าย",
+    "degree_level": "บัณฑิตศึกษา - ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301770",
+    "course_name_en": "ADV DISCRETE MATH",
+    "course_name_th": "คณิตศาสตร์ดีสครีตขั้นสูง",
+    "degree_level": "บัณฑิตศึกษา - ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301771",
+    "course_name_en": "AMCS SEM I",
+    "course_name_th": "สัมมนาคณิตศาสตร์ประยุกต์และวิทยาการคณนา 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301772",
+    "course_name_en": "AMCS SEM II",
+    "course_name_th": "สัมมนาคณิตศาสตร์ประยุกต์และวิทยาการคณนา 2",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "บัณฑิตศึกษา"
+    }
+  },
+  {
+    "course_id": "2301783",
+    "course_name_en": "ADV TOP ALGEBRA",
+    "course_name_th": "หัวข้อขั้นสูงทางพีชคณิต",
+    "degree_level": "บัณฑิตศึกษา - ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301784",
+    "course_name_en": "ADV TOP ANAL",
+    "course_name_th": "หัวข้อขั้นสูงทางการวิเคราะห์",
+    "degree_level": "บัณฑิตศึกษา - ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301785",
+    "course_name_en": "ADV TOP GEOM",
+    "course_name_th": "หัวข้อขั้นสูงทางเรขาคณิต",
+    "degree_level": "บัณฑิตศึกษา - ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301791",
+    "course_name_en": "SELECT TOP MATH I",
+    "course_name_th": "เรื่องคัดเฉพาะทางคณิตศาสตร์ 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301792",
+    "course_name_en": "SELECT TOP MATH II",
+    "course_name_th": "เรื่องคัดเฉพาะทางคณิตศาสตร์ 2",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301793",
+    "course_name_en": "SPC TOP COMP SC I",
+    "course_name_th": "หัวข้อพิเศษทางวิทยาการคอมพิวเตอร์ 1",
+    "degree_level": "บัณฑิตศึกษา - ดุษฎีบัณฑิต",
+    "prerequisites": {
+      "logic": "NONE",
+      "conditions": []
+    }
+  },
+  {
+    "course_id": "2301794",
+    "course_name_en": "SPC TPC COMP SC II",
+    "course_name_th": "หัวข้อพิเศษทางวิทยาการคอมพิวเตอร์ 2",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301796",
+    "course_name_en": "INDIV STU I",
+    "course_name_th": "เอกัตศึกษา 1",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301797",
+    "course_name_en": "INDIV STU II",
+    "course_name_th": "เอกัตศึกษา 2",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301798",
+    "course_name_en": "MATH RES PROJ",
+    "course_name_th": "โครงงานวิจัยคณิตศาสตร์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301800",
+    "course_name_en": "RES METH",
+    "course_name_th": "วิธีวิทยาการวิจัย",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301811",
+    "course_name_en": "THESIS",
+    "course_name_th": "วิทยานิพนธ์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301813",
+    "course_name_en": "THESIS",
+    "course_name_th": "วิทยานิพนธ์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301816",
+    "course_name_en": "THESIS",
+    "course_name_th": "วิทยานิพนธ์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301817",
+    "course_name_en": "THESIS",
+    "course_name_th": "วิทยานิพนธ์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301828",
+    "course_name_en": "DISSERTATION",
+    "course_name_th": "วิทยานิพนธ์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301829",
+    "course_name_en": "DISSERTATION",
+    "course_name_th": "วิทยานิพนธ์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301830",
+    "course_name_en": "DISSERTATION",
+    "course_name_th": "วิทยานิพนธ์",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301894",
+    "course_name_en": "DOC DISSERT SEM",
+    "course_name_th": "สัมมนาวิทยานิพนธ์ระดับดุษฎีบัณฑิต",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301896",
+    "course_name_en": "COMPREHENSIVE EXAM",
+    "course_name_th": "การสอบประมวลความรู้",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  },
+  {
+    "course_id": "2301897",
+    "course_name_en": "QUALIFYING EXAM",
+    "course_name_th": "การสอบวัดคุณสมบัติ",
+    "degree_level": "บัณฑิตศึกษา",
+    "prerequisites": {
+      "logic": "SINGLE",
+      "course_id": "ระดับการศึกษา"
+    }
+  }
+]
